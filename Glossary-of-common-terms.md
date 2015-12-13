@@ -25,6 +25,7 @@ Please use the following terms as noted below:
 * GitHub - not github or Git Hub or Github
 
 #H
+* Hoodie - not Hood.ie
 
 #I
 * interface, or interfaces - not inter face or inter-face
