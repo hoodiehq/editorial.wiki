@@ -22,7 +22,15 @@ For dates and years, use figures. Do not use st, nd, rd, or th with dates, and u
 ### Disability
 Coming...
 ### Gender-neutral Language
-Coming...
+
+We prefer to use gender-neutral language in referring to people. Singular "they" is fine:
+
+> When the user presses "enter" they shouldn't have to wait for a response.
+
+Our developer and user communities include people with many different gender identities and agender people. Instead of "you guys" as a second person plural, use "you all" or similar language.
+
+Don't refer to components with "he" or call them "guys".
+
 ### Grammar
 Coming...
 ### Headings and Titles
@@ -40,7 +48,7 @@ Always use a person’s first and last name the first time they are mentioned in
 ### Numerals
 Never begin a sentence with a figure, except for sentences that begin with a year. Examples: Two hundred freshmen attended. Five actors took the stage. 1776 was an important year.
 
-Use roman numerals to describe wars and to show sequences for people. Examples: World War II, Pope John Paul II, Elizabeth II.
+Use Roman numerals to describe wars and to show sequences for people. Examples: World War II, Pope John Paul II, Elizabeth II.
 
 For ordinal numbers, spell out first through ninth and use figures for 10th and above when describing order in time or location. Examples: second base, 10th in a row. Some ordinal numbers, such as those indicating political or geographic order, should use figures in all cases. Examples: 3rd District Court, 9th ward.
 
