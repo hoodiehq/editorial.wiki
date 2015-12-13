@@ -1,11 +1,13 @@
 # Hoodie Language Style Guide
 ## A Guide to the Hoodie Voice
+
 ### Core Guidelines
 **Engage**...
 
 **Be positive**...
 
 **Be helpful**...
+
 ### Abbreviations
 Coming...
 ### Active voice
