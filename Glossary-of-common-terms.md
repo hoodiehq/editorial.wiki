@@ -1,8 +1,11 @@
 Please use the following terms as noted below:
 
 #A
+* Angular.js
+* API - use instead of api
 
 #B
+* Backbone.js 
 * backend - not back end or back-end
 
 #C
@@ -13,6 +16,7 @@ Please use the following terms as noted below:
 * dreamcode - not dream code or dream-code
 
 #E
+* Ember.js
 
 #F
 * frontend - not front end or front-end
@@ -36,6 +40,7 @@ Please use the following terms as noted below:
 * meetup - not meet up or meet-up
 
 #N
+* noBackend - use noBackend when referring to the noBackend initiative 
 * Node.JS - use Node.JS when referring to the framework
 * Node - use Node when referring to the community 
 * npm - not NPM or Npm
@@ -56,12 +61,14 @@ Please use the following terms as noted below:
 * synchronisation – not synchronization
 
 #T
+* Twitter - not twitter
 
 #U
 
 #V
 
 #W
+* website - not web site or web-site
 
 #X
 
