@@ -9,6 +9,7 @@ Please use the following terms as noted below:
 * backend - not back end or back-end
 
 #C
+* clientside - not client side or client-side
 * CouchDB - not couchdb or couch db or couchDB
 
 #D
@@ -59,6 +60,7 @@ Please use the following terms as noted below:
 #R
 
 #S
+* serverside - not server side or server-side
 * synchronisation – not synchronization
 
 #T
