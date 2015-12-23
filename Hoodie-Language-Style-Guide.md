@@ -2,7 +2,7 @@
 ## A Guide to the Hoodie Voice
 
 ### Core Guidelines
-**Engage**...
+**Engage**. Talk directly to the person who is reading whatever document, post, or comment you are writing. Prompt them to take an action, start a conversation, or try something new. Getting even a single person to start engaging with the Hoodie community is a success - we want to grow the community as much as possible, and every person that becomes a part of the community (**engages** with it) is a success story.
 
 **Be positive**...
 
