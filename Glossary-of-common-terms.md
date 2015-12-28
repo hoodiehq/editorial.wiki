@@ -43,7 +43,7 @@ Please use the following terms as noted below:
 
 #N
 * noBackend - use noBackend when referring to the noBackend initiative 
-* Node.JS - use Node.JS when referring to the framework
+* Node.JS - use Node.js when referring to the framework
 * Node - use Node when referring to the community 
 * npm - not NPM or Npm
 
