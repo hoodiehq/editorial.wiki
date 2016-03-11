@@ -8,6 +8,8 @@
 
 **Be helpful**...
 
+**Be a bit fun**. We're not a big corporation, we're a friendly little collection of humans that do human things, and that includes being funny or delightful from time to time. Take the edge off a complicated topic by using a humourous example or finish off a long tutorial with a grin-worthy line. It'll make the experience more pleasant and more memorable.
+
 ### Abbreviations
 Coming...
 ### Active voice
@@ -21,6 +23,11 @@ For dates and years, use figures. Do not use st, nd, rd, or th with dates, and u
 
 ### Disability
 Coming...
+
+### Examples
+
+When writing examples, especially in code, try to avoid traditional abstractions such as `foo`, `bar`, `baz` and so on. Instead, aim for examples that build upon real-world concepts. It's easier to imagine a `library` that has many `books` than a `foo` that has many `bar`s. Take away the cognitive strain of having to learn the internal rules of an abstract example, they just distract from what our readers are actually trying to learn. However, please be aware to not use examples that are too specific to any given culture. For instance, a baseball-based example will be meaningless to most people outside the US and Japan.
+
 ### Gender-neutral Language
 
 We prefer to use gender-neutral language in referring to people. Singular "they" is fine:
