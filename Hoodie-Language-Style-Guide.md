@@ -65,7 +65,7 @@ When referring to money, use numerals. For cents or amounts of $1 million or mor
 ### Punctuation
 Use a single space after a period.
 
-Commas and periods go within quotation marks. Example: “I did nothing wrong,” he said. She said, “Let’s go to the Purdue game.”
+Commas and periods go within quotation marks. Example: “I did nothing wrong,” they said. They said, “Let’s go to the Purdue game.”
 ### Quotations
 Coming...
 ### Race
