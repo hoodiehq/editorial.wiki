@@ -28,6 +28,8 @@ Coming...
 
 When writing examples, especially in code, try to avoid traditional abstractions such as `foo`, `bar`, `baz` and so on. Instead, aim for examples that build upon real-world concepts. It's easier to imagine a `library` that has many `books` than a `foo` that has many `bar`s. Take away the cognitive strain of having to learn the internal rules of an abstract example, they just distract from what our readers are actually trying to learn. However, please be aware to not use examples that are too specific to any given culture. For instance, a baseball-based example will be meaningless to most people outside the US and Japan.
 
+![A Foo walks into a bar. This is an example of a joke.](https://dl.dropboxusercontent.com/u/929684/a_foo_walks_into_a_bar.png)
+
 ### Gender-neutral Language
 
 We prefer to use gender-neutral language in referring to people. Singular "they" is fine:
