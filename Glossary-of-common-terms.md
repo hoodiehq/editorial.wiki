@@ -49,6 +49,7 @@ Please use the following terms as noted below:
 
 #O
 * offline - not off line or off-line
+* Offline First - not offline-first or offlinefirst
 * Open Source - not opensource or open-source
 
 #P
