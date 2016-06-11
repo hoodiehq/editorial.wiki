@@ -117,7 +117,7 @@ Essentially the [TGIF post format](https://github.com/hoodiehq/hood.ie/blob/gh-p
 
 ### Intro:
 
-> “TGIF! – Thank Grohl, Gauss, Glob, Galileo and Science it’s Friday, and again it’s time for our weekly reading recommendations, prepared to help you get some good reading time on your weekend. As usual, they’re curated for you by Julia and Lena. Enjoy!”
+![Intro text](https://cldup.com/rAek7WKWeK.png)
 
 Or by you, so make sure to put your name in the right spot in the intro, with a corresponding link to where you can be reached on social media (usually Twitter, Google+ or GitHub).
 
@@ -125,13 +125,11 @@ Or by you, so make sure to put your name in the right spot in the intro, with a 
 
 **Links to stories:
 
-[Title written verbatim as the hyperlink copy](http://hyperlink.here)
-
-Or some introductory copy about why [this link is important](http://with.corresponding.link/here) because some stories need a little more invitation than just their title. 
+![Links formatting](https://cldup.com/qKeRjgwDJW.png)
 
 **Pull quotes:
 
-> A compelling pull quote from a story, that makes the reader drop everything to read the rest.<cite>By the author, [Of the compelling story]</cite> 
+![Pull quote formatting](https://cldup.com/5l4Vbqk4_6.png)
 
 You’ll want to try to include at least one pull quote per section. 
 
