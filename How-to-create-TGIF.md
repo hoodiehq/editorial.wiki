@@ -123,17 +123,17 @@ Or by you, so make sure to put your name in the right spot in the intro, with a 
 
 ### Topic Header
 
-**Links to stories:
+**Links to stories:**
 
 ![Links formatting](https://cldup.com/qKeRjgwDJW.png)
 
-**Pull quotes:
+**Pull quotes:**
 
 ![Pull quote formatting](https://cldup.com/5l4Vbqk4_6.png)
 
 You’ll want to try to include at least one pull quote per section. 
 
-**Embedded media
+**Embedded media**
 
 This includes embedded video and tweets from Twitter, but try to use them sparingly, since the embedded tweets often just appear like pull quotes, which causes a bit of redundancy in appearance. 
 
@@ -146,7 +146,7 @@ In order for the blockquote to play nicely with Markdown, simply remove the code
 
 `<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Thank glob it’s Friday! Here’s our weekend reading list, curated just for you by <a href="https://twitter.com/skeskali">@skeskali</a> Enjoy ❤️<a href="https://t.co/xDFRlORotA">https://t.co/xDFRlORotA</a></p>&mdash; Hoodie (@hoodiehq) <a href="https://twitter.com/hoodiehq/status/741374209641881600">June 10, 2016</a></blockquote>`
 
-**Images
+**Images**
 
 Markdown does allow for the sharing of images, just use this format:
 
