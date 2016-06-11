@@ -150,7 +150,7 @@ In order for the blockquote to play nicely with Markdown, simply remove the code
 
 Markdown does allow for the sharing of images, just use this format:
 
-![alt text for describing the image if it doesn't render](http://image.hyperlink)
+![Image markdown](https://cldup.com/3YhhPSDq9O.png)
 
 ### Other formatting odds and ends
 
@@ -163,6 +163,18 @@ For other language tips, check out the [Hoodie Language Style Guide](https://git
 
 ## Feedback and publication
 
-Once you have a draft, and you’ve formatted it with Markdown, you’re ready to get some feedback. Feedback is absolutely essential to everything we do at Hoodie, and that includes TGIF! 
+__Feedback__
+Once you have a draft, and you’ve formatted it with Markdown, you’re ready to get some feedback. __Feedback is absolutely essential to everything we do at Hoodie, and that includes TGIF!__ 
 
-There are different platforms where you can request feedback: through GitHub, if you’ve managed to create a pull request for your draft; in the [Hoodie Slack](http://hood.ie/chat/) (or IRC) in the _#general_ or _#editorial_ channels; via email (you can reach the [Editorial Team lead](mailto:jenn@neighbourhood.ie) here), or by pinging us on Twitter ([@hoodiehq](https://twitter.com/hoodiehq) or [@jennwrites](https://twitter.com/jennwrites), our DMs are open ☺️).  
+There are different platforms where you can request feedback: through GitHub, if you’ve managed to create a pull request for your draft; in the [Hoodie Slack](http://hood.ie/chat/) (or IRC) in the _#general_ or _#editorial_ channels; via email (you can reach the [Editorial Team lead](mailto:jenn@neighbourhood.ie) here), or by pinging us on Twitter ([@hoodiehq](https://twitter.com/hoodiehq) or [@jennwrites](https://twitter.com/jennwrites), our DMs are open ☺️).
+
+__Publication__
+To publish TGIF you’ll want to take your formatted draft and create a pull request (PR). If you’re unfamiliar, GitHub has an awesome tutorial on [learning the GitHub workflow](https://guides.github.com/introduction/flow/).
+
+We have also documented the [process for creating a blog post](https://github.com/hoodiehq/hood.ie#blog) (TGIF posts live on the Hoodie blog) so you can find instructions there as well. 
+
+You will need the approval of two Hoodie contributors in order to publish to the blog. This approval happens by receiving two “LGTM” (or, “looks good to me”) comments on a PR. 
+
+Once approved, and merged, by the powers of Jekyll your post will go live on the [Hoodie blog](http://hood.ie/blog/). 
+
+But wait—there’s just one more step! The final part of publication is sharing TGIF with the greater Hoodie community, via tweeting it out from the Hoodie Twitter. You can coordinate that through the [#editorial channel in Slack](http://hood.ie/chat/).     
