@@ -1,4 +1,4 @@
-TGIF, or **T**hank **G**-word-goes-here **I**t’s **F**riday, has been a staple of the Hoodie community since 2013. Many different collaborators have been responsible for this effort, but one thing has remained the same: we’ve always tried to collect the most interesting, informative, and inspirational links from the week and share them with the larger Hoodie community for some Friday (or weekend) reading. 
+**TGIF**, or **T**hank **G**-word-goes-here **I**t’s **F**riday, has been a staple of the Hoodie community since 2013. Many different collaborators have been responsible for this effort, but one thing has remained the same: we’ve always tried to collect the most interesting, informative, and inspirational links from the week and share them with the larger Hoodie community for some Friday (or weekend) reading. 
 
 The greater portion of the time commitment in this endeavor has always been on the curation—or finding of—the links. With that in mind, here are some tried and trusted methods and resources for fantastic reading: 
 
@@ -42,7 +42,7 @@ __By topic:__
 	+ [Motherboard](http://motherboard.vice.com/en_us)
 	+ [Recode](http://www.recode.net/)
 + Business  
-        + [Harvard Business Review](https://hbr.org/)
+	+ [Harvard Business Review](https://hbr.org/)
 	+ [Fast Company](http://www.fastcompany.com/)
 	+ [Freelancers Union](https://www.freelancersunion.org/)
 + Events
@@ -56,18 +56,18 @@ __By topic:__
 	+ [Femsplain](https://femsplain.com/)
 		
 __Projects we love:__  
-	+ [API Blueprint / Apiary](https://apiblueprint.org/)
-	+ [browserify](http://browserify.org/)
-	+ [CouchDB](https://blog.couchdb.org/)
-	+ [Ember.js](http://emberjs.com/blog/)
-	+ [GitHub](https://github.com/blog)
-	+ [Greenkeeper](https://blog.greenkeeper.io/)
-	+ [hapi](http://hapijs.com/)
-	+ [JSON API](http://jsonapi.org/)
-	+ [PouchDB](https://pouchdb.com/blog/)
-	+ [semantic-release](https://github.com/semantic-release/semantic-release)
-	+ [Tessel](https://tessel.io/blog)
-	+ [Your First PR](https://yourfirstpr.github.io/)
+  	+ [API Blueprint / Apiary](https://apiblueprint.org/)  
+	+ [browserify](http://browserify.org/)  
+	+ [CouchDB](https://blog.couchdb.org/)  
+	+ [Ember.js](http://emberjs.com/blog/)  
+	+ [GitHub](https://github.com/blog)  
+	+ [Greenkeeper](https://blog.greenkeeper.io/)  
+	+ [hapi](http://hapijs.com/)  
+	+ [JSON API](http://jsonapi.org/)  
+  	+ [PouchDB](https://pouchdb.com/blog/)  
+	+ [semantic-release](https://github.com/semantic-release/semantic-release)  
+	+ [Tessel](https://tessel.io/blog)  
+	+ [Your First PR](https://yourfirstpr.github.io/)  
 	
 __Friends’ blogs:__  
 	+ [&yet](https://andyet.com/)  
