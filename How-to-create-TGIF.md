@@ -1,5 +1,11 @@
 **TGIF**, or **T**hank **G**-word-goes-here **I**t’s **F**riday, has been a staple of the Hoodie community since 2013. Many different collaborators have been responsible for this effort, but one thing has remained the same: we’ve always tried to collect the most interesting, informative, and inspirational links from the week and share them with the larger Hoodie community for some Friday (or weekend) reading. 
 
+See examples of TGIF here:  
++ [TGIF 87: Laptop mentoring clouds app boom](http://hood.ie/blog/laptop-mentoring-clouds-app-boom-tgif-87.html)
++ [TGIF 84: CSSX funding dilemman LEGO pizza meeting](http://hood.ie/blog/cssx-funding-dilemma-lego-pizza-meeting-tgif-82.html)
++ [TGIF 77: Webkit resizer, tiny compiler](http://hood.ie/blog/webkit-resizer-tiny-compiler-tgif-77.html)
++ [TGIF 68: Unbossing Super Mario’s essentially good hiring novels while singing](http://hood.ie/blog/unbossing-mario-tgif-68.html)
+
 The greater portion of the time commitment in this endeavor has always been on the curation—or finding of—the links. With that in mind, here are some tried and trusted methods and resources for fantastic reading: 
 
 _(Editor’s note: For clarification, the following links are not to be shared in a TGIF post, but are excellent platforms for finding links)._
@@ -90,4 +96,75 @@ __Great natural curators on social media:__
 	+ [Lena Reinhard](https://twitter.com/Irnrd)  
 	+ [Paul Jarvis](https://twitter.com/pjrvs)  
 	+ [Una Kravets](https://twitter.com/una)  
-	+ [Zach Holman](https://twitter.com/holman)  
+	+ [Zach Holman](https://twitter.com/holman)
+
+__Remember that everything we share needs to keep in line with our [Code of Conduct](http://hood.ie/code-of-conduct/), in particular:__
+> We’re attentive in our communications, whether in person or online, and we’re tactful when approaching differing views. We are aware that language shapes reality. Thus, we use inclusive, gender-neutral language in the documents we provide and when we talk to people.
+
+## Creating a draft
+
+Once you have at least 3-5 links per section you’ll have enough content to create a draft. 
+
+For the Hoodie blog, we utilize [Markdown](https://daringfireball.net/projects/markdown/) formatting—which will be very important for you to know. Markdown is a text-to-HTML conversion tool for web writers. GitHub provides a [Markdown tutorial](https://guides.github.com/features/mastering-markdown/), and Daring Fireball has a particular thorough resource on [Markdown Syntax](https://daringfireball.net/projects/markdown/syntax).
+
+For some, it might be easier to create a first draft using a document writer liker Google Docs, Hackpad, Microsoft Word, Live Writer, etc. before formatting in Markdown.
+
+Once you have a good draft going, then you want to make sure you have it formatted correctly. For examples of the TGIF format see the [draft TGIF post in the hood.ie repo](https://github.com/hoodiehq/hood.ie/blob/gh-pages/_drafts/tgif-sample.md), or [this recent TGIF markdown file](https://github.com/hoodiehq/hood.ie/blob/gh-pages/_posts/2016-06-10-laptop-mentoring-clouds-app-boom-tgif-87.md).
+
+## Draft formatting
+
+Essentially the [TGIF post format](https://github.com/hoodiehq/hood.ie/blob/gh-pages/_drafts/tgif-sample.md) follows this pattern:
+
+### Intro:
+
+> “TGIF! – Thank Grohl, Gauss, Glob, Galileo and Science it’s Friday, and again it’s time for our weekly reading recommendations, prepared to help you get some good reading time on your weekend. As usual, they’re curated for you by Julia and Lena. Enjoy!”
+
+Or by you, so make sure to put your name in the right spot in the intro, with a corresponding link to where you can be reached on social media (usually Twitter, Google+ or GitHub).
+
+### Topic Header
+
+**Links to stories:
+
+[Title written verbatim as the hyperlink copy](http://hyperlink.here)
+
+Or some introductory copy about why [this link is important](http://with.corresponding.link/here) because some stories need a little more invitation than just their title. 
+
+**Pull quotes:
+
+> A compelling pull quote from a story, that makes the reader drop everything to read the rest.<cite>By the author, [Of the compelling story]</cite> 
+
+You’ll want to try to include at least one pull quote per section. 
+
+**Embedded media
+
+This includes embedded video and tweets from Twitter, but try to use them sparingly, since the embedded tweets often just appear like pull quotes, which causes a bit of redundancy in appearance. 
+
+When embedding media, be sure to delete extraneous scripts or tags, for example, when embedding a tweet, Twitter will give you a glob of code like this:
+
+`<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Thank glob it’s Friday! Here’s our weekend reading list, curated just for you by <a href="https://twitter.com/skeskali">@skeskali</a> Enjoy ❤️<a href="https://t.co/xDFRlORotA">https://t.co/xDFRlORotA</a></p>&mdash; Hoodie (@hoodiehq) <a href="https://twitter.com/hoodiehq/status/741374209641881600">June 10, 2016</a></blockquote>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>`
+
+In order for the blockquote to play nicely with Markdown, simply remove the code between the script tags at the very end:
+
+`<blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Thank glob it’s Friday! Here’s our weekend reading list, curated just for you by <a href="https://twitter.com/skeskali">@skeskali</a> Enjoy ❤️<a href="https://t.co/xDFRlORotA">https://t.co/xDFRlORotA</a></p>&mdash; Hoodie (@hoodiehq) <a href="https://twitter.com/hoodiehq/status/741374209641881600">June 10, 2016</a></blockquote>`
+
+**Images
+
+Markdown does allow for the sharing of images, just use this format:
+
+![alt text for describing the image if it doesn't render](http://image.hyperlink)
+
+### Other formatting odds and ends
+
++ Use (“”, ‘’) smart quotes (or curly quotes), in the place of ("", '') straight quotes since we’re long past the age of the typewriter.
++ Use hyphens (-) to connect terms (e.g., tie-in, toll-free call, two-thirds) and use the en dash (–) when referring to range (e.g., the May–September issue, pages 147–48). Use the em dash (—) like a parentheses, to show interruption in speech (e.g., “I wasn’t trying to imply——” “Then just what were you trying to do?”), or as substitute for something missing. Do not leave spaces between any of the three and their connecting word.  
++ Only use one space after a period in a sentence.
++ Avoid using __&__ for __and__ 
+
+For other language tips, check out the [Hoodie Language Style Guide](https://github.com/hoodiehq/editorial/wiki/Hoodie-Language-Style-Guide), and the [glossary of common terms](https://github.com/hoodiehq/editorial/wiki/Glossary-of-common-terms)—which comes in handy when trying to be consistent with different terms and names for technologies (e.g., is it Node, node, or Node.js? Or node.js?). 
+
+## Feedback and publication
+
+Once you have a draft, and you’ve formatted it with Markdown, you’re ready to get some feedback. Feedback is absolutely essential to everything we do at Hoodie, and that includes TGIF! 
+
+There are different platforms where you can request feedback: through GitHub, if you’ve managed to create a pull request for your draft; in the [Hoodie Slack](http://hood.ie/chat/) (or IRC) in the _#general_ or _#editorial_ channels; via email (you can reach the [Editorial Team lead](mailto:jenn@neighbourhood.ie) here), or by pinging us on Twitter ([@hoodiehq](https://twitter.com/hoodiehq) or [@jennwrites](https://twitter.com/jennwrites), our DMs are open ☺️).  
