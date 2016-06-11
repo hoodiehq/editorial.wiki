@@ -10,7 +10,7 @@ The greater portion of the time commitment in this endeavor has always been on t
 
 _(Editor’s note: For clarification, the following links are not to be shared in a TGIF post, but are excellent platforms for finding links)._
 
-## Curation:
+## Curation
 
 __Good starting points:__
 + _#links_ channel in [Hoodie Slack](http://hood.ie/chat/)
@@ -113,7 +113,7 @@ Once you have a good draft going, then you want to make sure you have it formatt
 
 ## Draft formatting
 
-Essentially the [TGIF post format](https://github.com/hoodiehq/hood.ie/blob/gh-pages/_drafts/tgif-sample.md) follows this pattern:
+The [TGIF post format](https://github.com/hoodiehq/hood.ie/blob/gh-pages/_drafts/tgif-sample.md) follows this pattern:
 
 ### Intro:
 
