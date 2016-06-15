@@ -177,4 +177,58 @@ You will need the approval of two Hoodie contributors in order to publish to the
 
 Once approved, and merged, by the powers of Jekyll your post will go live on the [Hoodie blog](http://hood.ie/blog/). 
 
-But wait—there’s just one more step! The final part of publication is sharing TGIF with the greater Hoodie community, via tweeting it out from the Hoodie Twitter. You can coordinate that through the [#editorial channel in Slack](http://hood.ie/chat/).     
+But wait—there’s just one more step! The final part of publication is sharing TGIF with the greater Hoodie community, via tweeting it out from the Hoodie Twitter. You can coordinate that through the [#editorial channel in Slack](http://hood.ie/chat/).
+
+## Creating and updating TGIF draft
+
+You can create and update a TGIF blog post draft directly on github.com by only using your browser. No need to install anything or use the terminal.
+
+__Step 1: create a new file__
+
+![Click on _posts](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/01-click-on-_posts.png)
+
+On the [hoodiehq/hood.ie repository page](https://github.com/hoodiehq/hood.ie/), click on the `_posts` folder
+
+![create new file](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/02-create-new-file.png)
+
+Then click on the `create new file` button
+
+__Step 2: Set a filename and copy paste the draft content__
+
+![set file name](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/03-set-filename-and-copy-and-paste-draft.png)
+
+Set the filename to something like `2016-06-10-TBD-tgif-88.md`, instead of `2016-06-10` use the date of the upcoming Friday for the TGIF, and instead of `88` set the number of the next TGIF (You can find out the last used number on the [Hoodie blog](http://hood.ie/blog/).
+
+Then copy the contents of the [empty TGIF post template](https://raw.githubusercontent.com/hoodiehq/hood.ie/gh-pages/_drafts/tgif-empty-sample.md) and paste it into the big text area below
+
+__Step 3: Create a commit for your draft__
+
+![Commit message and branch](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/04-commit-message-and-branch.png)
+
+Scroll to the bottom of the page. In the text field below `Commit changes`, enter `TGIF 88 draft` (replace `88` with the current number). In the options below, select the 2nd option (Create a new branch for this commit and start a pull request), and enter `tgif-88` (replace `88` with the current number) into the text input next to it.
+
+__Step 4: Start the pull request__
+
+![Pull request preview](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/05-pull-request-preview.png)
+
+You will see the preview of the pull request. Click on the big green `Create pull request` button.
+
+The draft has now been created and a pull request was started :)
+
+__Step 4: Edit the draft__
+
+![Edit draft](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/06-edit-draft.png)
+
+Open the `Files changes` tab and click on the small pen icon
+
+![Create update commit](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/07-update-commit.png)
+
+It looks just like when you created a new file. You can now make all the changes you want. When you are done, scroll to the bottom of the page, enter a commit message (format doesn’t matter, simply describe your changes) and click the big green `Commit changes` button
+
+That’s pretty much it. Repeat step 4 until you are ready. In the edit view you can also change the name from `2016-06-10-TBD-tgif-88.md` to what the final URL should be. Replace the `TBD` with the words used in the TGIF title, all lowercase, separated with dashes (e.g. if the title is `LAPTOP MENTORING CLOUDS APP BOOM: TGIF (88)`, then the file name is `2016-06-10-laptop-mentoring-clouds-app-boom-tgif-88.md`)
+
+__Preview__
+
+![Preview](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/08-preview.png)
+
+To preview the current version of the draft by clicking on the `Files changed` tab, and then on the `View` button.
