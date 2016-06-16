@@ -1,3 +1,12 @@
+## Table of Contents  
+  
++ [Curation](https://github.com/hoodiehq/editorial/wiki/How-to-create-TGIF#curation)
++ [Creating a draft](https://github.com/hoodiehq/editorial/wiki/How-to-create-TGIF#creating-a-draft)
++ [Draft formatting](https://github.com/hoodiehq/editorial/wiki/How-to-create-TGIF#draft-formatting)
++ [Feedback and publication](https://github.com/hoodiehq/editorial/wiki/How-to-create-TGIF#feedback-and-publication)
++ [Creating and updating TGIF draft in GitHub](https://github.com/hoodiehq/editorial/wiki/How-to-create-TGIF#creating-and-updating-tgif-draft)
+
+
 **TGIF**, or **T**hank **G**-word-goes-here **I**t’s **F**riday, has been a staple of the Hoodie community since 2013. Many different collaborators have been responsible for this effort, but one thing has remained the same: we’ve always tried to collect the most interesting, informative, and inspirational links from the week and share them with the larger Hoodie community for some Friday (or weekend) reading. 
 
 See examples of TGIF here:  
@@ -163,21 +172,17 @@ For other language tips, check out the [Hoodie Language Style Guide](https://git
 
 ## Feedback and publication
 
-__Feedback__
+__Feedback__  
 Once you have a draft, and you’ve formatted it with Markdown, you’re ready to get some feedback. __Feedback is absolutely essential to everything we do at Hoodie, and that includes TGIF!__ 
 
 There are different platforms where you can request feedback: through GitHub, if you’ve managed to create a pull request for your draft; in the [Hoodie Slack](http://hood.ie/chat/) (or IRC) in the _#general_ or _#editorial_ channels; via email (you can reach the [Editorial Team lead](mailto:jenn@neighbourhood.ie) here), or by pinging us on Twitter ([@hoodiehq](https://twitter.com/hoodiehq) or [@jennwrites](https://twitter.com/jennwrites), our DMs are open ☺️).
 
-__Publication__
+__Publication__  
 To publish TGIF you’ll want to take your formatted draft and create a pull request (PR). If you’re unfamiliar, GitHub has an awesome tutorial on [learning the GitHub workflow](https://guides.github.com/introduction/flow/).
 
 We have also documented the [process for creating a blog post](https://github.com/hoodiehq/hood.ie#blog) (TGIF posts live on the Hoodie blog) so you can find instructions there as well. 
 
-You will need the approval of two Hoodie contributors in order to publish to the blog. This approval happens by receiving two “LGTM” (or, “looks good to me”) comments on a PR. 
-
-Once approved, and merged, by the powers of Jekyll your post will go live on the [Hoodie blog](http://hood.ie/blog/). 
-
-But wait—there’s just one more step! The final part of publication is sharing TGIF with the greater Hoodie community, via tweeting it out from the Hoodie Twitter. You can coordinate that through the [#editorial channel in Slack](http://hood.ie/chat/).
+However, it’s also possible to create a PR right from the browser, as demonstrated below.
 
 ## Creating and updating TGIF draft
 
@@ -231,4 +236,11 @@ __Preview__
 
 ![Preview](https://dl.dropboxusercontent.com/u/732913/hoodie/TGIF-steps/08-preview.png)
 
-To preview the current version of the draft by clicking on the `Files changed` tab, and then on the `View` button.
+To preview the current version of the draft by clicking on the `Files changed` tab, and then on the `View` button.  
+  
+__Going “live” on the blog__  
+You will need the approval of two Hoodie contributors in order to publish to the blog. This approval happens by receiving two “LGTM” (or, “looks good to me”) comments on a PR. 
+
+Once approved, and merged, by the powers of Jekyll your post will go live on the [Hoodie blog](http://hood.ie/blog/). 
+
+But wait—__there’s just one more step!__ The final part of publication is sharing TGIF with the greater Hoodie community, via tweeting it out from the Hoodie Twitter. You can coordinate that through the [#editorial channel in Slack](http://hood.ie/chat/).
