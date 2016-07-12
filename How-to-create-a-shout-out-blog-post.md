@@ -35,3 +35,30 @@ When the script finished, it will create a file like `shoutouts-2016-07-12.md` i
 ## Step by Step
 
 1. Open the `shoutouts-*.md` file created by `github-shoutouts` (see above)
+2. Add the outline of the blog post to the top of the file (or create a new one, as you like)
+
+```
+<summary here>
+
+### New Contributors
+
+<intro and list of new contributors sorted by name. Start with first-time Open Source contributors, then list new contributors to Hoodie>
+
+### New Contributions to Hoodie
+
+<list of contributions by contributor, sorted by name>
+
+### Thanks to our maintainers
+
+Thanks to our maintainers, who review all kinds of new contributions before they make their way to our code, documentation or website <3
+
+<list of people who reviewed pull request and help maintain the community in other ways>
+
+### Special thanks
+
+<give extra shoutouts to things you want to highlight, see the [Special Thanks section of this shout out blog post](http://hood.ie/blog/shoutouts-week-24.html) as an example. Don’t worry about repeating yourself. Ask around if people have suggestions to whom they want to give shout outs to and for what. This is your stage, trust your guts, there is little you can make wrong here. And if you realise you forgot someone, make sure they get a shout out in the next blog post
+```
+
+Tips
+
+- use emoji. Everything can be better with emoji :) Check out Kent C. Dodds’ [all-contributors](https://github.com/kentcdodds/all-contributors) for ideas what emjoi to use to highlight different contributions
