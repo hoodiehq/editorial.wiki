@@ -138,7 +138,9 @@ Or by you, so make sure to put your name in the right spot in the intro, with a 
 
 **Pull quotes:**
 
-![Pull quote formatting](https://cldup.com/5l4Vbqk4_6.png)
+`> The fascinating quote goes right here like this behind the little crocodile mouth.`
+
+`-<cite>Author’s name goes here, [Title of the piece you’re sharing](followed by the link to it)</cite>`
 
 You’ll want to try to include at least one pull quote per section. 
 
