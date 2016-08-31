@@ -94,7 +94,7 @@ __Friends’ blogs:__
 	+ [Mozilla](https://blog.mozilla.org/)  
 	+ [Meetup](http://blog.meetup.com/)  
 			
-__Great natural curators on social media:__  
+__Great active community curators on social media:__  
 	+ [Andy Baio](https://twitter.com/waxpancake)  
 	+ [Anil Dash](https://twitter.com/anildash)  
 	+ [Daniel Eden](https://twitter.com/_dte)  
